@@ -1,18 +1,19 @@
-<?php 
-$SUM = 0;
-$conteur = 0;
+<?php
 
-$prices = [8000, 5000, 15000, 3000, 12000];
- for ($i = 0; $i < COUNT($prices); $i++) {
-    $SUM = $SUM + $prices[$i];
+$prix = [8000, 5000, 15000, 3000, 12000];
 
-    if($prices[$i] > 7000) {
-        $conteur++;
+$total = 0;
+$compteur = 0;
+
+foreach ($prix as $p) {
+    $total += $p;
+
+    if ($p > 7000) {
+        $compteur++;
     }
+}
 
- }
- echo "Total : " . $SUM . '<br>';
- echo "Prix > 700 : " . $conteur;
+echo $total . '<br>';
+echo $compteur;
+
 ?>
-
-
